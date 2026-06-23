@@ -1,0 +1,286 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#faf8f3;
+}
+
+.top-bar{
+    background-color:#c67a12;
+    color: white;
+    padding: 10px 40px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.top-bar i{
+    margin-right:8px;
+    font-size:14px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    background: white;
+}
+
+.navbar-logo{
+    width:300px;
+    height:250px;
+}
+
+.navbar a:hover{
+    /* background: #c67a12; */
+    transform: translateY(-3px);
+}
+
+.navbar a {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    font-size: 30px;
+    margin: 0 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #0a5c36; /* green */
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #0a5c36;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+.navbar ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 25px;
+    font-weight:lighter;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit; /* optional: keeps the text color from parent */
+}
+
+.active{
+    color: #c67a12;
+    font-weight: bold;
+}
+
+.icons{
+    display: flex;
+    gap: 40px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:80px 60px;
+    background:#f5f3ef;
+    gap:40px;
+}
+
+.info-text{
+    flex:1;
+}
+
+.info-text h4{
+    color:#c67a12;
+    font-size:50px;
+    margin-bottom:15px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+.info-text h2{
+    color:#0f4d2e;
+    font-size:90px;
+    line-height:1;
+    margin-bottom:25px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+.info-text p{
+    font-size:28px;
+    line-height:1.5;
+    max-width:650px;
+}
+
+.info-image{
+    flex:1;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.info-image img{
+    width:100%;
+    max-width:900px;
+    height:auto;
+}
+
+.journey-section{
+    width:90%;
+    margin:50px auto;
+    background:#fbf8f1;
+    border-radius:20px;
+    padding:40px;
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.journey-left{
+    flex:1;
+}
+
+.sub-title{
+    color:#c67a12;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+.journey-left h2{
+    color:#0f4d2e;
+    font-size:48px;
+    margin:10px 0;
+    font-family:'Cormorant Garamond', serif;
+}
+
+.intro{
+    color:#555;
+    margin-bottom:15px;
+}
+
+blockquote{
+    color:#c67a12;
+    font-style:italic;
+    font-size:22px;
+    border-left:4px solid #c67a12;
+    padding-left:15px;
+    margin:15px 0;
+}
+
+.journey-left p{
+    color:#444;
+    line-height:1.8;
+}
+
+.journey-right{
+    flex:1;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    border:1px solid #eee;
+    border-radius:15px;
+    padding:25px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card i{
+    width:60px;
+    height:60px;
+    background:#f8f5ed;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    color:#0f4d2e;
+}
+
+.stat-card h3{
+    color:#0f4d2e;
+    font-size:32px;
+}
+
+.stat-card p{
+    color:#666;
+}
+
+.mission-vision{
+    width:90%;
+    margin:50px auto;
+    background:#f8f6f0;
+    border-radius:20px;
+    padding:35px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    border:1px solid #eee;
+}
+
+.box{
+    flex:1;
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.icon{
+    width:80px;
+    height:80px;
+    background:#0f4d2e;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.icon i{
+    color:white;
+    font-size:35px;
+}
+
+.content span{
+    color:#0f4d2e;
+    font-size:14px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.content{
+    flex:1;
+}
+
+.content h3{
+    margin-top:10px;
+    font-size:18px;
+    font-weight:400;
+    line-height:1.6;
+    color:#444;
+}
+
+.divider{
+    width:1px;
+    height:120px;
+    background:#ddd;
+}
